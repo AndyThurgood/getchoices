@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · Choice</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/icon.png">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<main class="wrap doc">
+<h1>We can't find that page</h1>
+<p><a href="/">Go to the Choice home page</a></p>
+</main>
+<script>
+const view = location.pathname.match(/^\/(support|privacy)\/?$/i);
+if (view) location.replace("/#" + view[1].toLowerCase());
+</script>
+</body>
+</html>
