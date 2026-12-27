@@ -134,7 +134,7 @@ const support = `<div class="wrap doc">
 <h1>Support</h1>
 <p class="lead">Email us at ${inline(EMAIL)} and tell us what happened and which iPhone you have. Please leave out anything private from your choices.</p>
 <div class="note"><h3>If things feel heavy</h3>
-<p>Choice isn't a crisis service. In the UK and Ireland you can call Samaritans free, day or night, on <a href="tel:116123">116 123</a>. If you or someone else is in danger, call 999.</p></div>
+<p>Choice isn't a crisis service. Free help is there day and night: Samaritans on <a href="tel:116123">116 123</a> in the UK and Ireland, <a href="tel:988">988</a> in the US and Canada, Lifeline on <a href="tel:131114">13 11 14</a> in Australia, and <a href="tel:1737">1737</a> in New Zealand. Elsewhere, <a href="https://befrienders.org/find-support-now/">Befrienders Worldwide</a> lists helplines by country. If you or someone else is in danger, call your local emergency number.</p></div>
 <h2>Common questions</h2>
 ${faq.map(([q, a]) => `<details><summary>${escape(q)}</summary><p>${escape(a)}</p></details>`).join("\n")}
 </div>`;
