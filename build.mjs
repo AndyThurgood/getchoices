@@ -11,6 +11,9 @@ import { fileURLToPath } from "node:url";
 
 // Keep this the same as the address in PrivacyNotice.md.
 const EMAIL = "support@choicewithpip.com";
+const APP_ID = "6852426781";
+// No country in the link, so Apple can open the visitor's own store.
+const APP_STORE = `https://apps.apple.com/app/id${APP_ID}`;
 
 const root = dirname(fileURLToPath(import.meta.url));
 const noticePath = join(process.env.CHOICE_APP ?? join(root, "../choice"), "Choice/Resources/PrivacyNotice.md");
@@ -68,7 +71,7 @@ function show(moved) {
 addEventListener("hashchange", () => show(true));
 show(false);`;
 
-const site = (views) => `${head(views[0].title, `<meta name="description" content="Log a choice in seconds, look back on how it felt, and see your path grow with Pip. Private by default.">\n`)}<body>
+const site = (views) => `${head(views[0].title, `<meta name="description" content="Log a choice in seconds, look back on how it felt, and see your path grow with Pip. Private by default.">\n<meta name="apple-itunes-app" content="app-id=${APP_ID}">\n`)}<body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap">
 <a class="brand" href="#home"><img src="/assets/icon.png" alt="" width="40" height="40">Choice</a>
@@ -106,7 +109,8 @@ const home = `<section class="wrap hero">
 <div>
 <h1>Notice your choices, and how they feel later</h1>
 <p class="lead">Log a choice in a few seconds. A day or a week on, Pip asks how it feels now. Over time, your choices become a path you can look back along.</p>
-<p>Coming soon to iPhone.</p>
+<a class="store-badge" href="${APP_STORE}"><img src="/assets/badges/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>
+<p class="small">Free, with an optional Choice+ subscription. Needs an iPhone with iOS 17 or later.</p>
 </div>
 <img class="phone" src="/assets/journey.jpg" width="644" height="1400" alt="Choice's Journey screen: a winding path of choices, such as calling Mum for a catch-up, with the paths not taken branching off to the side.">
 </section>

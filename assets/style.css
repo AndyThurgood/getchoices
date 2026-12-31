@@ -35,6 +35,11 @@ h3 { font-size: 1.125rem; margin: 0 0 6px; }
 p { margin: 0 0 16px; }
 .lead { font-size: 1.25rem; color: var(--muted); max-width: 34em; }
 
+/* App Store badge: Apple's artwork, unmodified, with clear space around it (Apple's guidelines). */
+.store-badge { display: inline-block; line-height: 0; padding: 4px 0; margin: 8px 0 12px; }
+.store-badge img { height: 54px; width: auto; }
+.small { font-size: 0.9375rem; color: var(--muted); }
+
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 340px); gap: 56px; align-items: center; padding-block: 40px 88px; }
 .phone { border-radius: 44px; border: 8px solid #2e2440; width: 100%; max-width: 340px; justify-self: center; }
 .points { background: var(--surface); border-block: 1px solid var(--line); padding-block: 64px; }
